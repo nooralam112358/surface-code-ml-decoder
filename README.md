@@ -64,7 +64,7 @@ The dataset contains 200,000 samples and 40 detector-event features per sample.
 ## Project Structure
 
 ```text
-QEC_ML_Project/
+surface-code-ml-decoder/
 │
 ├── data/
 │   ├── X_physical_error.npy
