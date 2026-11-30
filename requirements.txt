@@ -1,0 +1,13 @@
+
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+stim
+pymatching
+qiskit
+tensorflow
+statsmodels
+jupyter
+
