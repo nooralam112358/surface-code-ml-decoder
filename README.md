@@ -70,9 +70,9 @@ surface-code-ml-decoder/
 │   ├── X_physical_error.npy
 │   └── Y_logical_error.npy
 │
-├── surface-code-ml-decoder.ipynb
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── surface-code-ml-decoder.ipynb
 ```
 
 ## How to Run
